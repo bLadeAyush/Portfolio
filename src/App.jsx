@@ -1,12 +1,11 @@
 import React from "react";
+import Navbar from "./components/Navbar";
 
 const App = () => {
   return (
-    <div>
-      <h1 className="text-4xl font-bold underline text-center mt-10">
-        Welcome to my portfolio
-      </h1>
-    </div>
+    <main>
+      <Navbar />
+    </main>
   );
 };
 
