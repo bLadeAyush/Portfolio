@@ -1,5 +1,6 @@
 import { navIcons } from "#constants";
 import { navLinks } from "@/constants";
+import dayjs from "dayjs";
 import React from "react";
 const Navbar = () => {
   return (
@@ -24,6 +25,7 @@ const Navbar = () => {
             </li>
           ))}
         </ul>
+        <time>{dayjs().format("ddd MMM D h:mm A")}</time>
       </div>
     </nav>
   );
